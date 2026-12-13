@@ -1,0 +1,14 @@
+{
+  "name": "isaiah",
+  "version": "1.0.0",
+  "description": "a combination of a few different things, including a simple web server and a basic API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test index.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
